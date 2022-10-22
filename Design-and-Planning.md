@@ -9,8 +9,16 @@
 
 ### Backend API
 
-|**Model**|**API**|**GET**|**POST**|**PUT**|**DELETE**|
-|-----------|-----------|---------|--------|----------|---------|
+**Model** | **API** | **GET** | **POST** | **PUT** | **DELETE**
+-- | -- | -- | -- | -- | --
+Book | /api/book/ | Get book info at most 1000 queriable by title, author, and tag | Create new book | X | X
+  | /api/book/:id/ | Get specified book info | X | Edit book info | Delete book
+(LendInfo) | /api/lend/ | Get lend info and book info queriable by title, author, and tag | Create register | X | X
+  | /api/lend/:id/ | Get specified lend info | X | Edit lend info | Delete lend info
+  | /api/lend/user/ | Get lend info specified user lended | X | X | X
+(BorrowInfo) | /api/borrow/ | X | Create new borrow | X | X
+  | /api/borrow/:id/ | X | X | Edit borrow state | X
+  | /api/borrow/user/ | Get borrow info specified user lended | X | X | X
 
 ## Frontend
 
