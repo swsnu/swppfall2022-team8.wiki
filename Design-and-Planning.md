@@ -7,6 +7,8 @@
 ## Backend
 ### Model ER-Diagram
 
+![Main](https://user-images.githubusercontent.com/61928634/197334779-84339272-0e58-4409-a4ef-033c1c081bd3.png)
+
 ### Backend API
 
 **Model** | **API** | **GET** | **POST** | **PUT** | **DELETE**
