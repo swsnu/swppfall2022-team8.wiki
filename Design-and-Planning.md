@@ -43,6 +43,7 @@ Book | /api/book/ | Get book info at most 1000 queriable by title, author, and t
 ### Axios Design 
 
 ## Implementation Plan
+![sprint](https://user-images.githubusercontent.com/61928634/197341321-dcbd666d-4bda-4460-99df-3efffed35367.png)
 
 ### Project Development Dependencies
 
