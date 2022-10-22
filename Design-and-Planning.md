@@ -25,6 +25,10 @@ Book | /api/book/ | Get book info at most 1000 queriable by title, author, and t
 
 ## Frontend
 
+### View
+![view의 복사본 drawio (1)](https://user-images.githubusercontent.com/61928634/197336605-1342e094-6c27-4a86-983b-8692f1280fe0.png)
+
+
 ### Frontend Components
 
 ### Frontend Description
