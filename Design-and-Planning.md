@@ -30,6 +30,7 @@ Book | /api/book/ | Get book info at most 1000 queriable by title, author, and t
 
 
 ### Frontend Components
+![Components drawio (1)](https://user-images.githubusercontent.com/61928634/197340534-d13827cc-185f-45a8-9a6b-cb57e80decad.png)
 
 ### Frontend Description
 
