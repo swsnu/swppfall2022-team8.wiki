@@ -2,7 +2,11 @@
 <img width="953" alt="SystemArchitecture" src="https://user-images.githubusercontent.com/61928634/197326883-dba48526-c422-493b-95cb-67cbd41db008.PNG">
 
 * Frontend
+   * React.js: frontend library
+   * Redux: state management
 * Backend
+   * Django
+   * SQLite3
 
 ## Backend
 ### Model ER-Diagram
@@ -26,8 +30,10 @@ Book | /api/book/ | Get book info at most 1000 queriable by title, author, and t
 ## Frontend
 
 ### View
-![view의 복사본 drawio (1)](https://user-images.githubusercontent.com/61928634/197336605-1342e094-6c27-4a86-983b-8692f1280fe0.png)
 
+This is the user interface for view design.
+
+![view의 복사본 drawio (1)](https://user-images.githubusercontent.com/61928634/197336605-1342e094-6c27-4a86-983b-8692f1280fe0.png)
 
 ### Frontend Components
 ![Components drawio (1)](https://user-images.githubusercontent.com/61928634/197340534-d13827cc-185f-45a8-9a6b-cb57e80decad.png)
@@ -45,9 +51,52 @@ Book | /api/book/ | Get book info at most 1000 queriable by title, author, and t
 ## Implementation Plan
 ![sprint](https://user-images.githubusercontent.com/61928634/197341321-dcbd666d-4bda-4460-99df-3efffed35367.png)
 
-### Project Development Dependencies
+### Sprint Plan
 
-### Feature-task difficulties & sprint
+Front(Page) | Back | Feature | Difficulties(1-5) | Expected Time(mins) | Sprints | Person
+-- | -- | -- | -- | -- | -- | --
+Main |   | go to BookList page | 1 | 5 | 2 | 준수
+BookList |   | go to BookList page | 1 | 5 | 2 | 대현
+  |   | go to BookDetail page | 1 | 5 | 2 |  
+  |   | go to Main page | 1 | 5 | 2 |  
+  |   | go to Chat page | 1 | 5 | 2 |  
+  |   | go to BookRegister page | 1 | 5 | 2 |  
+BookRegister |   | input blanks, can add and delete tags and additional questions | 1 | 10 | 2 | 준수
+BookEdit |   | input blanks, can add and delete tags and additional questions | 1 | 5 | 2 |  
+BookDetail |   | show detailed info | 1 | 5 | 2 | 대현
+  |   | go to BookRequest page | 1 | 5 | 2 |  
+  |   | go to BookEdit page | 1 | 5 | 2 |  
+BookRequest |   | show additional questions, input blanks | 1 | 5 | 2 | 태영
+  |   | go to Chatting page | 1 | 5 | 2 |  
+  | Book Model |   | 3 | 30 | 2 | 환호
+All Pages  (when signed in) |   | can go to Main page, Chatting page, UserInfo page, Book Register page | 1 |   | 3 |  
+All Pages  (when signed in) |   | can logout | 2 |   |   |  
+Signup |   | create user, go to Main page | 2 | 20 | 3 |  
+Sign in |   | login, go to Main page | 2 | 20 | 3 |  
+UserInfo |   | show current books lending,  can go to book detail page | 2 | 20 | 3 |  
+  |   | show current books borrowing, can go to book detail page | 2 | 20 | 3 |  
+  |   | show and can change preference tags | 2 | 20 | 3 |  
+  |   | show watching books' status  and can cancel watching | 2 | 20 | 3 |  
+Chatting |   | can select chatting room by clicking user | 2 |   | 3 |  
+  |   | can send and receive message | 5 |   | 3 |  
+Main |   | show recommended books and can go to book detail | 4 |   | 3 |  
+BookDetail |   | can watch book status | 2 |   | 3 |  
+BookRequest |   | can go to Chatting page, automatically send first message with answers of additional questions | 2 |   | 3 |  
+BookList |   | can search by author, title, tag |   |   | 3 |  
+  | recommendation system | basic recommendation system |   |   | 3 |  
+  | combine frontend and backend | ensure every pages work correctly |   |   | 3 |  
+  | recommendation system | advanced recommend with ML |   |   | 4 |  
+BookRegister |   | upload book image | 3 |   | 4 |  
+BookEdit |   | upload book image | 1 |   | 4 |  
+BookDetail |   | show book image | 2 |   | 4 |  
+Main |   | watching book notification  when book is able to borrow |   |   | 4 |  
+BookDetail |   | lender can change book status to returned |   | 4 |  
+BookRegister |   | book title can be selected among  search results of current keyword | 4 |   | 4 |  
+Testing All pages | Test |   |   |   | 4 |  
+Design all pages |   | design with CSS |   |   | 5 |  
+Optimize |   | optimize and add additional features |   | 5 |  
+
+
 
 ## Testing Plan
 
