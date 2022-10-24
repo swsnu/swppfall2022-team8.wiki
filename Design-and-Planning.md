@@ -12,7 +12,9 @@
 ### Model ER-Diagram
 
 This is the structure of Django model we will use.
-![Main](https://user-images.githubusercontent.com/61928634/197334779-84339272-0e58-4409-a4ef-033c1c081bd3.png)
+
+<img width="840" alt="temp_1666597902595 -1239079399" src="https://user-images.githubusercontent.com/61928634/197475245-a61666a6-78ab-4b78-b76d-f9458502626e.png">
+
 
 ### Backend API
 
