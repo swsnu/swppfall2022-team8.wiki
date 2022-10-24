@@ -40,6 +40,33 @@ This is the user interface for view design.
 ### Frontend Components
 ![Components drawio (1)](https://user-images.githubusercontent.com/61928634/197340534-d13827cc-185f-45a8-9a6b-cb57e80decad.png)
 
+The functionality and the requirement for each page are described as follow. 
+
+1. Main Page
+
+- Search bar for searching books. It navigates to List Page. 
+- Show book recommendation.
+- Logo, Chatting, User Status and Register button should be in the top of the all pages.
+
+2. Book Detail Page
+
+- Show book information(image, owner, book name, book status, borrowing cost, book status, book description)
+- Request button should navigate to Book Request Page.
+- Watch button makes the user get the status of book whenever it is available. 
+- Edit button is visible only for the owner. It navigates to Book Edit Page. 
+
+3. Book Request Page
+
+4. Book Register Page
+
+5. List Page
+
+6. Book Edit Page
+
+7. User Status Page
+
+8. Chatting Page
+
 ### Frontend Description
 
 ### Frontend Components Relationship
@@ -102,3 +129,20 @@ Optimize |   | optimize and add additional features |   | 5 |  
 
 ## Testing Plan
 
+### Unit Testing
+
+Each sprint, we will test components and modules with coverage over 80%. The following frameworks will be used for testing
+
+* React: Jest
+* Django: Python unit test
+
+### Functional Testing
+
+From sprint 4, we will also test APIs with mock data.
+
+* React: Cypress
+* Django: Python test
+
+### Acceptance & integration testing
+
+We will do integration testing by Travis CI.
