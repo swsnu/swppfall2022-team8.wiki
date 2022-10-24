@@ -57,15 +57,39 @@ The functionality and the requirement for each page are described as follow.
 
 3. Book Request Page
 
+- It shows questions the owner already prepared. 
+- The user can write the answer for the questions in the answer input.
+- Send to lender navigates to Chatting Page and sends the answers to the book owner.
+
 4. Book Register Page
+
+- Book Register Page can be available by clicking Register button in the top of any page.
+- User can upload book image and write book information(name, borrowing cost, info, tag, questions)
+- Add question button makes new question input which the user can prepare a new question.
+- Submit button navigates to Book Detail Page which the user submitted. 
 
 5. List Page
 
+- The page shows the search result. 
+- Each book detail should show book image, book name, book description.
+- Search bar must be shown in this page too.
+
 6. Book Edit Page
+
+- Book Edit Page is similar to Book Register Page except the input should be already filled with existing information.
 
 7. User Status Page
 
+- It shows lists of books which user lent, borrowed, is watching.
+- Each book list should show the book image, book name, book description.
+
 8. Chatting Page
+
+- It should show the list of other users the user chatted before.
+- Clicking other user, the chatting must be shown.
+- User can write messages in the input. 
+- Clicking Submit button, the messages sends to the other user.
+- The user chatting works in real time.
 
 ### Frontend Description
 
