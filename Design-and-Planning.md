@@ -92,16 +92,6 @@ The functionality and the requirement for each page are described as follow.
 ### Frontend Components
 ![Components drawio (1)](https://user-images.githubusercontent.com/61928634/197340534-d13827cc-185f-45a8-9a6b-cb57e80decad.png)
 
-### Frontend Description
-
-### Frontend Components Relationship
-
-### States of Reducer
-
-### Actions of Reducer
-
-### Axios Design 
-
 ## Implementation Plan
 ![sprint](https://user-images.githubusercontent.com/61928634/197341321-dcbd666d-4bda-4460-99df-3efffed35367.png)
 
