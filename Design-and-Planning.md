@@ -37,9 +37,6 @@ This is the user interface for view design.
 
 ![view의 복사본 drawio (1)](https://user-images.githubusercontent.com/61928634/197336605-1342e094-6c27-4a86-983b-8692f1280fe0.png)
 
-### Frontend Components
-![Components drawio (1)](https://user-images.githubusercontent.com/61928634/197340534-d13827cc-185f-45a8-9a6b-cb57e80decad.png)
-
 The functionality and the requirement for each page are described as follow. 
 
 1. Main Page
@@ -90,6 +87,9 @@ The functionality and the requirement for each page are described as follow.
 - User can write messages in the input. 
 - Clicking Submit button, the messages sends to the other user.
 - The user chatting works in real time.
+
+### Frontend Components
+![Components drawio (1)](https://user-images.githubusercontent.com/61928634/197340534-d13827cc-185f-45a8-9a6b-cb57e80decad.png)
 
 ### Frontend Description
 
