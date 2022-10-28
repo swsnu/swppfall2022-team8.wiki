@@ -70,7 +70,7 @@ Upon clicking ‘submit’ button, the user is redirected to /books/:book_id/
 Everything is the same with scenario 1.
 
 
-#### Feature :  & search & borrow & watch
+#### Feature :  search & borrow & watch
 
 Actors: A user who wants to borrow a book
 
