@@ -10,7 +10,7 @@ We made the basic contents of website such as login/logout, search, register, an
 
 ## Demo of Out Project
 
-we will introduce and show the following main features of our websites. 
+we will introduce and show the following main features of our website. 
 
 * user features(sign up, sign in and sign out)
 * basic features(register, search, and show book detail, etc.)
