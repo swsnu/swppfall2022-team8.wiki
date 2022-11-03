@@ -6,11 +6,11 @@ We will present three contents: what we have done; demo of our project; what we 
 
 Our website's name is 'BookVillage', where we can borrow or lend books each other.
 
-We made the basic contents of website such as login/logout, search, register, and user status.
+We made the basic contents of the website such as login/logout, search, register, and user status.
 
 ## Demo of Out Project
 
-we will introduce and show the following main features of our website. 
+We will introduce and show the following main features of our website. 
 
 * user features(sign up, sign in and sign out)
 * basic features(register, search, and show book detail, etc.)
