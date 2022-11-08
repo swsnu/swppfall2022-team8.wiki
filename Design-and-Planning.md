@@ -1,3 +1,7 @@
+## Revision History
+* Rev. 1.0 2022-10-24 - initial version 
+* Rev. 1.1 2022-11-08 - revised
+
 ## System Architecture
 <img width="953" alt="SystemArchitecture" src="https://user-images.githubusercontent.com/61928634/197326883-dba48526-c422-493b-95cb-67cbd41db008.PNG">
 
