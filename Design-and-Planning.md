@@ -125,23 +125,23 @@ UserInfo |   | show current books lending,  can go to book detail page | 2 | 20
   |   | show current books borrowing, can go to book detail page | 2 | 20 | 3 | 준수
   |   | show and can change preference tags | 2 | 20 | 3 | 준수
   |   | show watching books' status  and can cancel watching | 2 | 20 | 3 | 준수
-Chatting |   | can select chatting room by clicking user | 2 | 20 | 3 | 태영
-  |   | can send and receive message | 5 | 360 | 3 | 태영
+Chatting |   | can select chatting room by clicking user | 2 | 20 | 3 | 대현
+  |   | can send and receive message | 5 | 360 | 3 | 대현
 Main |   | show recommended books and can go to book detail | 4 | 240 | 3 | 준수, 환호
 BookDetail |   | can watch book status | 2 | 20 | 3 | 준수
 BookRequest |   | can go to Chatting page, automatically send first message with answers of additional questions | 2 | 20 | 3 | 태영
 BookList |   | can search by author, title, tag | 3 | 60 | 3 | 대현
-  | recommendation system | basic recommendation system | 2 | 20 | 3 | 대현
+  | recommendation system | basic recommendation system | 2 | 20 | 3 | 준수
   | combine frontend and backend | ensure every pages work correctly | 2 | 20 | 3 | 대현
-  | recommendation system | advanced recommend with ML | 5 | 360 | 4 | 대현, 태영
+  | recommendation system | advanced recommend with ML | 5 | 360 | 4 | 준수
 BookRegister |   | upload book image | 3 | 60 | 4 | 준수
 BookEdit |   | upload book image | 2 | 20 | 4 | 준수
 BookDetail |   | show book image | 2 | 20 | 4 | 대현
 Main |   | watching book notification  when book is able to borrow | 3 | 60 | 4 | 대현
 BookDetail |   | lender can change book status to returned | 3 | 60 | 4 | 대현
 BookRegister |   | book title can be selected among  search results of current keyword | 4 | 240 | 4 | 준수
-Testing All pages | Test |   | 4 | 240 | 4 | 태영, 환호
-Design all pages |   | design with CSS | 5 | 300 | 5 | 준수, 대현
+Testing All pages | Test |   | 4 | 240 | 4 | 대현, 환호
+Design all pages |   | design with CSS | 5 | 300 | 5 | 태영
 Optimize |   | optimize and add additional features | 5 | 360 | 5 | 태영, 환호
 
 
