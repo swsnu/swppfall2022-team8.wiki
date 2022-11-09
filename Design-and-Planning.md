@@ -17,7 +17,8 @@
 
 This is the structure of Django model we will use.
 
-<img width="840" alt="temp_1666597902595 -1239079399" src="https://user-images.githubusercontent.com/61928634/197475245-a61666a6-78ab-4b78-b76d-f9458502626e.png">
+![E-R diagram drawio](https://user-images.githubusercontent.com/61928634/200846128-9f5d66d1-502d-4ff4-a19a-80a935b2fb73.png)
+
 
 Rectangle stands for relation schema. The attributes are listed inside relation rectangle, followed by methods for Django models. "PK" indicates primary key, "FK" indicates foreign key and the arrow represents the constraints for foreign keys.
 
