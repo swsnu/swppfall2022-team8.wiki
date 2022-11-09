@@ -39,7 +39,7 @@ User | /api/user/ | X | Create new user | X | X
  &nbsp; | /api/user/watch/ | Get users watching lends | X | Edit watching lends | X
  &nbsp; | /api/user/tag/ | Get user's subscribed tags | X | Edit user's subscribed tags | X
  &nbsp; | /api/user/recommend/ | Get recommendation based on user's subscribed tags | X | X | X
- &nbsp; | /api/room/ | Get the chat room | Create a new chat room | X | X
+ Chat | /api/room/ | Get the chat room | Create a new chat room | X | X
 
 ## Frontend
 
