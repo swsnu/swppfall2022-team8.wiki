@@ -176,4 +176,6 @@ After the user clicks a book, the user is navigated to /book/:book_id.
 
 
 ### User Interface Requirements
-![image](https://user-images.githubusercontent.com/61928634/201463072-cb501c2f-50d9-4a82-ac17-0495d334b19c.png)
+
+![197336605-1342e094-6c27-4a86-983b-8692f1280fe0](https://user-images.githubusercontent.com/61928634/201468887-1e5573fa-7159-4da8-b946-28de6f912a2a.png)
+
