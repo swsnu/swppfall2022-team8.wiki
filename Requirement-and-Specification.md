@@ -2,7 +2,8 @@
 
 ## Project Requirements and Specification
 
-### 13/10/2022, Rev. 1.0 - initial version
+* 13/10/2022, Rev. 1.0 - initial version
+* 12/11/2022, Rev. 1.1 - revised
 
 ### Abstract
 
