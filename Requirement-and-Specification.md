@@ -175,4 +175,4 @@ After the user clicks a book, the user is navigated to /book/:book_id.
 
 
 ### User Interface Requirements
-![KakaoTalk_20221013_160330467](https://user-images.githubusercontent.com/107753635/195527927-f5cf6237-d5e0-411d-b943-3b7f1369e8d7.png)
+![image](https://user-images.githubusercontent.com/61928634/201463072-cb501c2f-50d9-4a82-ac17-0495d334b19c.png)
