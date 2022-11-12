@@ -102,7 +102,7 @@ The functionality and the requirement for each page are described as follow.
 - The user chatting works in real time.
 
 ### Frontend Components
-![Components drawio (1)](https://user-images.githubusercontent.com/61928634/197340534-d13827cc-185f-45a8-9a6b-cb57e80decad.png)
+![image](https://user-images.githubusercontent.com/61928634/201462757-f87b4525-2e6f-4b94-a2f9-51e5f6bc0011.png)
 
 ## Implementation Plan
 ![sprint](https://user-images.githubusercontent.com/61928634/197341321-dcbd666d-4bda-4460-99df-3efffed35367.png)
