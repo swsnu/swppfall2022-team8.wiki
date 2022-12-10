@@ -10,9 +10,15 @@
 * Frontend
    * React.js: frontend library
    * Redux: state management
+   * Nginx
 * Backend
    * Django
-   * SQLite3
+   * Celery
+   * Redis
+   * S3
+   * RDS (MySQL)
+   * uWSGI
+   * Daphne
 
 ## Backend
 ### Model ER-Diagram
