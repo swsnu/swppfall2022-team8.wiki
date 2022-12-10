@@ -1,9 +1,11 @@
 ## Revision History
 * Rev. 1.0 2022-10-24 - initial version 
 * Rev. 1.1 2022-11-08 - revised
+* Rev. 1.2 2022-12-10 - revised
 
 ## System Architecture
-<img width="953" alt="SystemArchitecture" src="https://user-images.githubusercontent.com/61928634/197326883-dba48526-c422-493b-95cb-67cbd41db008.PNG">
+![system architecture](https://user-images.githubusercontent.com/107753635/206851667-115a0fed-18d6-46b7-8c65-bd600f9550e6.png)
+
 
 * Frontend
    * React.js: frontend library
